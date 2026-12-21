@@ -1,0 +1,81 @@
+AI输入词
+评价分析讨论串中的3个角色的言论合理性，并总结情况，提出你的观点，结果生成一份md文件，如果无法md，就正常输出文字结论，同时注明你是否看过原视频和评论里的相关链接，
+
+以下是原始内容
+原视频
+https://www.bilibili.com/video/BV1pzUWzyEbH/?vd_source=fc95e5b12ebaaaafac20de963f275f12#reply323809924817
+你们觉得复联5有这个鸣潮二创好看吗？露蒂丝看小时候我就这样打架，依旧F12拉偏架，不禁感叹ai实在太强大了
+
+主评论
+这个两分钟视频只花了1500，按这个价格这种质量的动漫做一部番剧只用20万就够了，哪怕算上抽卡和废片成本顶多100万，这在ai时代前简直无法想象
+
+主评论下方的讨论
+角色A,B,C，A-B 即为A回复B
+
+A
+分镜，人物原画，视频，全程都可以ai做，不用公开人物，哪来的版权呢，内嵌水印也是可以去掉的，理论上做出来个视频，没人知道你是用什么模型做的，
+B-A
+你要商用就不能这样干，这种自媒体平台是没什么大的主体才没事，但凡你做个番剧成立个公司试试[吃瓜]。
+C-A
+人家审核直接叫你把用过的数据发出来，ai套过什么都要检查，ai出来都几年了，又不是没有这种案例，现在的公司都是用自己的原画师喂的。ai的法案还会越来越完善，真以为互联网没痕迹呢。
+A-C
+我所有内容纯AI生成，图片分镜不需要额外输入数据，因此是0 ，seedance输入就是前面的图片+分镜，然后呢，我的痕迹在哪？我查了gpt协议，AI产物所有权归用户，我不生成公开版权人物的形象理论上不构成侵权，seedance的协议还没查到，但网上全是seedance视频，
+A-C
+ 你说AI案例，那你举例呗，我这边摆出了我的证据，观点就是，AI非版权角色的原图+AI分镜+AI视频的产物 理论上不构成侵权，至于什么叫非版权角色 由相关法律法规定义，很显然，不可能我凭空生成的所有AI角色都侵权，
+A-B
+ 不是，遍地的AI短剧是干嘛的？那不是商用？人物难道是自己画的?分镜难道是自己写的？什么叫商用不能这么干，AI游戏上架的多了去了，AI短剧遍地都是，
+A-C
+为什么做不到，是因为要花钱，这很难理解？？跟技术有什么关系吗？xqc都能做游戏了，他要想他做个电影出来都是分分钟的事，
+C-A
+你不商用当然归你个人所有咯[喜极而泣]逻辑能力0分吧。
+C-A
+原来要花钱啊，我以为不要钱呢。[喜极而泣]
+A-C
+占比，自己去看gpt协议，能不能商用，https://openai.com/policies/terms-of-use/?utm_source=chatgpt.com，
+A-C
+神人，让你举例子宁愿嘲讽我也不愿找例子，也别说网上例子一大堆 不需要找，这是讨论的基本素质，我说A 我就拿证据A，你说B你就拿证据B，而不是只会嘲讽，
+A-C
+协议原文 Ownership of content. As between you and OpenAI, and to the extent permitted by applicable law, you (a) retain your ownership rights in Input and (b) own the Output. We hereby assign to you all our right, title, and interest, if any, in and to Output. gpt官方回复 https://help.openai.com/en/articles/6783457-what-is-chatgpt?utm_source=chatgpt.com Subject to the Content Policy and Terms, you own the output you create with ChatGPT, including the right to reprint, sell, and merchandise – regardless of whether output was generated through a free or paid plan.
+B-A
+那些AI短剧可没有那么多的分镜抄袭，都是洗了稿或者买了剧本要么就是合作的，最多的就是番茄小说或者哪里的文本合作改编，你以为真是纯复刻啊
+A-B
+首选，我从头到尾没说复刻，我的原话是 分镜，人物原画，视频，全程都可以ai做，不用公开人物，哪来的版权呢，内嵌水印也是可以去掉的，理论上做出来个视频，没人知道你是用什么模型做的，，这句话我的含义是，从0开始，不提供任何现有数据，拿到的AI结果再拿去做视频生成，前提是我的AI结果首先不构成侵权的情况下，我就是不认为这样的流程 不能商用，我去拿原神图片去做视频那不是主动找死吗
+B-A
+那我问你，AI的数据是蒸馏谁的？是不是蒸馏现有的作品出来的？万一用了蒸馏别人数据的东西难道就不会侵权了？你不会连这点都认识不到吧？
+B-A
+那我问你，AI的数据是蒸馏谁的？是不是蒸馏现有的作品出来的？万一用了蒸馏别人数据的东西难道就不会侵权了？你不会连这点都认识不到吧？
+A-B 
+别的我不说，这是GPT协议原文，  Ownership of content. As between you and OpenAI, and to the extent permitted by applicable law, you (a) retain your ownership rights in Input and (b) own the Output. We hereby assign to you all our right, title, and interest, if any, in and to Output. gpt官方回复 https://help.openai.com/en/articles/6783457-what-is-chatgpt?utm_source=chatgpt.com Subject to the Content Policy and Terms, you own the output you create with ChatGPT, including the right to reprint, sell, and merchandise – regardless of whether output was generated through a free or paid plan.
+你随便找个国内AI，这段话贴给AI，你直接问 gpt的结果能否商用，前提是我的AI结果本身不构成明确的版权侵权，你看AI怎么回复，  然后你说的这段话首先是有技术性错误，具体不指出了，但AI模型训练过程中使用的非法侵权数据，是否需要用户来承担责任，这点我搜了下，默认是不承担的，这不属于用户的责任范畴，但如果AI结果比如形象和画风等等，实在跟某人作品雷同，那某人照样可以起诉，
+A-B 
+ 别扯远，最初的问题就是能不能商用，我支持商用就是因为不认为这套流程侵权，你说的能不能一步到位，我目前理解跟侵权这一讨论核心没有关系，因此不做讨论，当然你可以进一步解释你刚才的说法的含义，
+B-A
+你这套流程的实际操作不就是AI一步到位？怎么就不可能侵权？除非你的AI所用的全部数据你自己都有版权或者都是你自己的
+A-B
+另外，回复被吞了一条，补上，你可以拿如下文字问国内其他AI(让你问AI是降低检索门槛，不是说AI完全可信)，按照以下协议， “在我的AI结果不构成侵权的前提下，AI结果是否可以商用，openai是否会追责”，看AI如何回答
+协议原文 Ownership of content. As between you and OpenAI, and to the extent permitted by applicable law, you (a) retain your ownership rights in Input and (b) own the Output. We hereby assign to you all our right, title, and interest, if any, in and to Output. gpt官方回复 https://help.openai.com/en/articles/6783457-what-is-chatgpt?utm_source=chatgpt.com Subject to the Content Policy and Terms, you own the output you create with ChatGPT, including the right to reprint, sell, and merchandise – regardless of whether output was generated through a free or paid plan.
+A-B
+我明白你的意思，你的核心思路是，AI模型本身用到了很多合法or侵权数据，但无论如何，不是我自己的训练数据，那AI结果无论是怎样，包含了他人的劳动成功，那我拿AI结果去做事，无论过程如何， 依旧侵权，是这样吧，你可以进一步补充
+B-A
+差不多就是这个意思，就像之前好像是香港那边有个游戏公司就是用的AI做宣传动画，蒸馏到鸣潮绯雪的大招动画上去了。你要是个人，别人最多说你二创，你要是公司，律师函马上就来了。你用市面上的AI就很难避免会蒸馏到别人的东西，一般来说，现在各行各业都是自己去训练自己的AI模型，要么就是专门的公司定制一个。
+B-A 
+【鸣潮绯雪大招被贴脸抄袭，甚至特效里还有绯雪照片，近乎一比一抄袭-哔哩哔哩】 鸣潮绯雪大招被贴脸抄袭，甚至特效里还有绯雪照片，近乎一比一抄袭
+A-B
+但实际上，你这观点站不住，AI的产物，图片和视频仅仅是一小部分，按照你的观点，AI的任何产出其实都属于侵权，现在的大语言模型还是扩散模型（图片视频那种），本质都是拿数据训练，因为训练数据不可能征得每个人的同意，这一点，无论是gpt还是seedance，都一样，想都不用想，而如果规定为侵权，这显然是不合理的，也不会有法律这么规定， 目前，针对图片视频这种媒体范畴，国内并没有明确法律规定，AI生成=侵权，除非你的结果内容，有明确构成侵权的嫌疑，比如我拿原神的图片去商用，那是找死，但我随机生成一个人物去拿去商用，我相信全球绝大部分国家都不会认可这构成侵权，相关内容你可以自行找国产AI去确认，我可以确信我的回答大部分都是AI认可的，再者，你把你的原话和我的原话 一起贴给AI，让AI评价双方的漏洞，我已经找AI评价过一轮了，如果你要看结论，可以私信，
+B-A
+所以他们是训练但是不生产,你问一下你的AI，他的回答负法律责任不,你看我给你的视频链接了没，这就是现实中的AI操作
+A-B
+请你不要老是挑刺，你让我问AI回答负法律责任，本质你只想表达，AI的回答并不能作为呈堂供证，你实际去问了AI吗？要么没有，要么你问了，但AI的回答对你不利，所以你来反问我，试图挑我的刺，或者回答对你有利，你来嘲讽我，无论是那种情况，你都没有正面回应，
+B-A
+你以为我在挑刺[笑哭]，那是你不了解AI聊东西是个什么样，什么叫做反复横跳，什么叫做上点强度就断开对话，你要不用GPT试试呢[笑哭]
+
+A-B
+我现在认为， 你对于AI领域没有足够的认知，平时也很少用AI，你的一些术语也是错的，你的认知完全不足以讨论这个话题，因此后续我拒绝继续讨论，你可以认为我认输，至于这句话 “这就是现实中的AI操作”，很难评价，这套流程根本就不是我说的 从0开始，相似度这么高，大概率是v2v的形式，在最开始的阶段就已经有侵权嫌疑了，因为v2v拿的别人的游戏素材 ，这跟我的最开始的原话根本不在一个频道上，你跟我的讨论完全只基于这一个案例，告辞
+B-A
+得，又是一个AI信仰者[喜极而泣]
+A-B
+因为我用过国内外很多大模型，包括语言大模型，图片模型，视频模型，我自己是程序员，gpt我当然用，你不妨说说你用过几个模型，花了多少钱，比我多，我就认输，如何,你说我不了解AI聊东西，我可以接受，前提是你用AI的深度要比我深，我先说我的数据，dp api花了200多，各种中转站加起来50刀，方舟引擎花了大概三四百，都有账单，你说的gpt,还有grok，cluade ,国内的qwen,seed,dp都用过，图片的话，seedream，gpt iamge,qwen ，wan系列，用过，视频用得少，seedance和wan用过，agent的话，claude ，codex, dsh，qcoder,用过，
+B-A
+我去问了一下GPT，就是复制你所说的流程，从商用的角度，给出了不同的答案。关键点在于，具体的表达是否达到复制。如果到了复制的程度被告了，平台先下掉番剧，这其中的损失可不小哦，还有后续的法律问题
+B-A
+而且我们现在讨论的是商用的实际操作情况，是法律问题，而且你说的V2V那是你知道的情况下这么去做，万一AI在你不知道的情况下做出来的东西实际上达到了V2V的具体内容表现呢？
